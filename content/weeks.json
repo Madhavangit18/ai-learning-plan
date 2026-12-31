@@ -28,7 +28,7 @@
  "weeks": [
   {
    "phase": 0,
-   "title": "Python basics",
+   "title": "Python basics!",
    "build": "Expense calculator and ticket pricing program",
    "learn": "Variables, strings, numbers, input, operators, print",
    "docs": "https://docs.python.org/3/tutorial/",
