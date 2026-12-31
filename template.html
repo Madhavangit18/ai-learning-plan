@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>QA to AI Engineer: 24-week build plan</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b1020;--s1:#121a30;--s2:#1a2547;--ink:#e8edf7;--mut:#9aa7c4;--line:#26335a;--acc:#3ddc97;--on:#07140e;--p0:#3ddc97;--p1:#5aa9ff;--p2:#b48cff;--p3:#ff9f5a;--p4:#ff6b9a;--p5:#ffd166;--head:"Space Grotesk",system-ui,sans-serif;--body:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;color-scheme:dark}
+@media (prefers-color-scheme:light){:root{--bg:#f4f6fb;--s1:#fff;--s2:#eaf0fb;--ink:#101828;--mut:#52607a;--line:#d3dcee;--acc:#0a8f5b;--on:#fff;color-scheme:light}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 var(--body);background-image:radial-gradient(900px 380px at 85% -120px,color-mix(in srgb,var(--acc) 20%,transparent),transparent)}
+a{color:var(--acc)}
+.wrap{max-width:900px;margin:0 auto;padding:0 18px}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:14px;height:56px}
+.brand{font:700 1.1rem var(--head)}
+.mbar{flex:1;height:8px;background:var(--line);border-radius:4px;overflow:hidden}
+.mbar i{display:block;height:100%;width:0;background:var(--acc);transition:width .4s}
+.cnt{font:600 .85rem var(--mono);color:var(--mut)}
+.hero{display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center;padding:46px 0 18px}
+@media(max-width:640px){.hero{grid-template-columns:1fr}.ring{margin:0 auto}}
+h1{font:700 clamp(2.1rem,6.5vw,3.3rem)/1.06 var(--head);margin:0 0 14px;letter-spacing:-.02em}
+h1 em{font-style:normal;color:var(--acc)}
+.lead{color:var(--mut);font-size:1.12rem;margin:0 0 22px}
+.btn{display:inline-block;font:600 1rem var(--body);padding:13px 24px;border-radius:10px;border:2px solid var(--acc);background:transparent;color:var(--ink);text-decoration:none;cursor:pointer;margin:0 8px 8px 0}
+.btn.pri{background:var(--acc);color:var(--on)}
+.ring{position:relative;width:160px;height:160px}
+.ring svg{transform:rotate(-90deg);width:160px;height:160px}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;text-align:center;font:700 1.9rem/1.1 var(--head)}
+.ring small{display:block;font:600 .78rem var(--body);color:var(--mut);margin-top:2px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
+.stat{background:var(--s1);border:1px solid var(--line);border-radius:14px;padding:14px 10px;text-align:center}
+.stat b{display:block;font:700 1.9rem var(--head);color:var(--acc);line-height:1.1}
+.stat span{color:var(--mut);font-size:.88rem}
+nav.pills{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+nav.pills a{background:var(--s1);border:1px solid var(--line);border-radius:999px;padding:7px 15px;text-decoration:none;color:var(--ink);font-size:.9rem;font-weight:600}
+nav.pills a:hover{border-color:var(--acc)}
+h2{font:700 1.75rem var(--head);margin:60px 0 8px;letter-spacing:-.01em}
+h3{font:700 1.2rem var(--head);margin:0 0 6px}
+.mut{color:var(--mut)}
+.note{background:var(--s1);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:12px 0}
+.daily{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0}
+@media(max-width:560px){.daily{grid-template-columns:repeat(2,1fr)}}
+.daily div{background:var(--s1);border:1px solid var(--line);border-radius:14px;padding:12px;text-align:center}
+.daily b{display:block;font:700 1.6rem var(--head);color:var(--acc)}
+.daily span{font-size:.85rem;color:var(--mut)}
+.phase{margin:36px 0 10px;padding:14px 16px;border-radius:14px;background:var(--s1);border:1px solid var(--line);border-left:7px solid var(--c)}
+.phase .k{font:600 .75rem var(--mono);color:var(--mut);text-transform:uppercase;letter-spacing:.08em}
+.phase h3{margin:2px 0}
+.phase p{margin:0;color:var(--mut);font-size:.95rem}
+.p0{--c:var(--p0)}.p1{--c:var(--p1)}.p2{--c:var(--p2)}.p3{--c:var(--p3)}.p4{--c:var(--p4)}.p5{--c:var(--p5)}
+.week{background:var(--s1);border:1px solid var(--line);border-radius:14px;margin:9px 0;overflow:hidden}
+.week.done{border-color:var(--acc)}
+.week summary{display:flex;gap:14px;align-items:center;padding:14px 16px;cursor:pointer;list-style:none}
+.week summary::-webkit-details-marker{display:none}
+.no{flex:none;width:48px;height:48px;border-radius:13px;background:var(--c);color:#0b1020;font:700 1.25rem var(--head);display:grid;place-items:center}
+.t{flex:1;min-width:0}
+.t b{display:block;font:700 1.08rem var(--head)}
+.t small{color:var(--mut);font-size:.88rem;display:block;line-height:1.4}
+.st{flex:none;font:600 .75rem var(--mono);color:var(--mut)}
+.week.done .st{color:var(--acc)}
+.inner{padding:4px 16px 16px;border-top:1px solid var(--line)}
+.minis{list-style:none;margin:10px 0;padding:0}
+.minis li{margin:7px 0}
+.minis label{display:flex;gap:12px;align-items:flex-start;background:var(--s2);border-radius:10px;padding:11px 13px;cursor:pointer}
+.minis label b{display:block;font:600 .72rem var(--mono);color:var(--c);letter-spacing:.04em}
+.minis input{width:24px;height:24px;accent-color:var(--acc);flex:none;margin-top:1px}
+.minis input:checked+span{text-decoration:line-through;color:var(--mut)}
+.step{background:var(--s1);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:14px 0}
+.num{display:inline-grid;place-items:center;min-width:32px;height:32px;padding:0 9px;border-radius:16px;background:var(--acc);color:var(--on);font:700 .9rem var(--head);margin-right:10px}
+.step ol,.step ul{padding-left:22px}
+pre{background:#060b17;color:#cdeedd;border:1px solid var(--line);border-radius:10px;padding:12px 14px;overflow-x:auto;font:400 14px/1.6 var(--mono);margin:10px 0}
+code{font-family:var(--mono);font-size:.88em;background:var(--s2);padding:1px 6px;border-radius:5px}
+pre code{background:none;padding:0}
+.tip{background:color-mix(in srgb,var(--p5) 16%,transparent);border-left:4px solid var(--p5);padding:10px 14px;border-radius:8px;margin:10px 0}
+textarea{width:100%;display:block;font:14px/1.55 var(--mono);background:#060b17;color:#cdeedd;border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:170px;tab-size:4;margin:6px 0 12px}
+#ans{min-height:64px}
+label{font-weight:600;font-size:.9rem}
+button{font:600 .95rem var(--body);padding:10px 20px;border-radius:10px;border:2px solid var(--acc);background:transparent;color:var(--ink);cursor:pointer;margin:2px 8px 2px 0}
+button.go2{background:var(--acc);color:var(--on)}
+#out{min-height:56px;white-space:pre-wrap}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}
+.ch{background:var(--s1);border:1px solid var(--line);border-radius:14px;padding:13px 15px}
+.ch summary{cursor:pointer}
+.card{background:var(--s1);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.92rem}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--s2)}
+footer{margin:60px 0 40px;color:var(--mut);font-size:.9rem;text-align:center}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><span class="brand">QA → AI</span><div class="mbar"><i id="mb"></i></div><span class="cnt"><span id="n1">0</span>/{{TOTAL}}</span></div></header>
+<main class="wrap">
+
+<section class="hero">
+<div>
+<h1>From <em>QA</em> to AI integration engineer</h1>
+<p class="lead">24 weeks, 90 minutes a day, free tools only. Build small projects every week and tick them off as you go.</p>
+<a class="btn pri" href="#week1">Start Week 1</a><a class="btn" href="#path">See the 24-week path</a>
+</div>
+<div class="ring"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" fill="none" stroke="var(--line)" stroke-width="10"/><circle id="rg" cx="60" cy="60" r="52" fill="none" stroke="var(--acc)" stroke-width="10" stroke-linecap="round" stroke-dasharray="326.7" stroke-dashoffset="326.7"/></svg><b><span><span id="pc">0%</span><small id="lv">Beginner</small></span></b></div>
+</section>
+
+<div class="stats"><div class="stat"><b>24</b><span>weeks</span></div><div class="stat"><b>{{TOTAL}}</b><span>mini projects</span></div><div class="stat"><b>5</b><span>GitHub repos</span></div></div>
+
+<nav class="pills"><a href="#week1">Week 1 guide</a><a href="#editor">Python editor</a><a href="#path">Path</a><a href="#challenges">Challenges</a><a href="#roles">Roles</a><a href="#interview">Interviews</a><a href="#repos">Portfolio</a></nav>
+
+<div class="note"><b>A note on languages.</b> You know Java, and that is a real strength. Most AI integration tutorials and MCP examples use Python, so this plan teaches Python first. Keep your Rest Assured and TestNG skills as your testing edge.</div>
+
+<h2>Your daily 90 minutes</h2>
+<div class="daily"><div><b>20</b><span>learn one concept</span></div><div><b>45</b><span>build, type the code</span></div><div><b>15</b><span>test and debug</span></div><div><b>10</b><span>notes and commit</span></div></div>
+<p class="mut">Days 1–2 learn and try. Day 3 mini project. Days 4–5 extend, test and fix. Day 6 README and push. Day 7 rest. Tick a week only when you can do it alone.</p>
+
+{{WEEK1}}
+{{EDITOR}}
+
+<h2 id="path">Your 24-week path</h2>
+<p class="mut">Tap a week to open it. Your current week opens by itself.</p>
+{{WEEKS}}
+
+<h2 id="challenges">Build challenges</h2>
+<p class="mut">Try each one before opening the hint. Write at least three test cases for every challenge.</p>
+{{CHALLENGES}}
+
+{{EXTRA}}
+<footer>Made with Python. Edit the files in <code>content/</code> and rebuild.</footer>
+</main>
+
+<script>
+(function(){
+var K="plan-v2",TOTAL={{TOTAL}},S={};
+try{S=JSON.parse(localStorage.getItem(K)||"{}")}catch(e){}
+var boxes=[].slice.call(document.querySelectorAll(".mini"));
+var names=["Beginner","Script writer","API caller","AI builder","Integrator","Engineer"];
+function paint(){
+ var n=0;
+ boxes.forEach(function(b){b.checked=!!S[b.dataset.k];if(b.checked)n++});
+ [].forEach.call(document.querySelectorAll(".week"),function(w){
+  var m=w.querySelectorAll(".mini"),c=0;
+  [].forEach.call(m,function(b){if(b.checked)c++});
+  w.classList.toggle("done",c===m.length);
+  w.querySelector(".st").textContent=c===m.length?"DONE":c+"/"+m.length;
+ });
+ var p=n/TOTAL;
+ document.getElementById("mb").style.width=(p*100)+"%";
+ document.getElementById("n1").textContent=n;
+ document.getElementById("pc").textContent=Math.round(p*100)+"%";
+ document.getElementById("rg").style.strokeDashoffset=326.7*(1-p);
+ document.getElementById("lv").textContent=names[Math.min(5,Math.floor(n/12))];
+}
+boxes.forEach(function(b){b.addEventListener("change",function(){
+ if(b.checked)S[b.dataset.k]=1;else delete S[b.dataset.k];
+ try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}
+ paint();
+})});
+paint();
+var cur=document.querySelector(".week:not(.done) details");
+if(cur)cur.open=true;
+})();
+</script>
+<script>
+{{EDITOR_JS}}
+</script>
+</body>
+</html>

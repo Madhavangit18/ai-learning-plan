@@ -1,0 +1,97 @@
+<h2 id="week1">Start here: Week 1 step by step</h2>
+<p class="mut">Follow this in order. Type every line yourself instead of copy-pasting, because typing is how your fingers learn. About 90 minutes a day.</p>
+
+<div class="step"><h3><span class="num">0</span>Setup (first day, 30 minutes)</h3>
+<ol><li>Install Python from <a href="https://www.python.org/downloads/" target="_blank" rel="noopener">python.org/downloads</a>. On Windows, tick “Add python.exe to PATH” before clicking Install.</li>
+<li>Install VS Code from <a href="https://code.visualstudio.com/" target="_blank" rel="noopener">code.visualstudio.com</a>. Open it, go to Extensions, and install “Python”.</li>
+<li>Make a folder called <code>python-foundations-lab</code>. In VS Code choose File, Open Folder, and pick it.</li>
+<li>Create a file <code>hello.py</code> with one line, then run it in the VS Code terminal (Terminal menu, New Terminal):</li></ol>
+<pre>print("Hello, I am learning Python")</pre>
+<pre>python hello.py</pre>
+<p class="mut">On Mac or Linux use <code>python3 hello.py</code>. If you see your message, setup is done.</p></div>
+
+<div class="step"><h3><span class="num">1</span>Where to learn (use only these this week)</h3>
+<ul>
+<li><b>Video, follow along:</b> <a href="https://www.youtube.com/watch?v=_uQrJ0TkZlc" target="_blank" rel="noopener">Programming with Mosh: Python Tutorial for Beginners</a>. Watch only the first hour this week (setup, variables, input, numbers, strings). Pause and type each example. If that link ever fails, search YouTube for the title.</li>
+<li><b>Practice in the browser, no setup:</b> <a href="https://www.w3schools.com/python/python_variables.asp" target="_blank" rel="noopener">W3Schools Python variables</a> has a “Try it Yourself” button on every example.</li>
+<li><b>Free interactive lessons:</b> <a href="https://www.learnpython.org/" target="_blank" rel="noopener">learnpython.org</a></li>
+<li><b>Official reference:</b> <a href="https://docs.python.org/3/tutorial/introduction.html" target="_blank" rel="noopener">Python tutorial, introduction</a></li></ul></div>
+
+<div class="step"><h3><span class="num">2</span>Day 1: variables and print (20 minutes learn, then type this)</h3>
+<p>A variable is a labelled box that stores a value. Text goes in quotes. An f-string (<code>f"..."</code>) lets you put variables inside text using curly brackets.</p>
+<pre>name = "Ravi"
+age = 28
+print("My name is", name)
+print(f"I am {age} years old")
+print(f"Next year I will be {age + 1}")</pre>
+<p>Change the values and run again. Break it on purpose (remove a quote) and read the red error message.</p></div>
+
+<div class="step"><h3><span class="num">3</span>Day 2: asking the user (input)</h3>
+<p><code>input()</code> always gives you text. Use <code>int()</code> or <code>float()</code> to turn it into a number.</p>
+<pre>city = input("Which city do you live in? ")
+print("You live in", city)
+age = int(input("Your age? "))
+print("Next year you will be", age + 1)</pre></div>
+
+<div class="step"><h3><span class="num">P1</span>Project 1 (Days 1–2): Personal intro card</h3>
+<p>Save as <code>intro_card.py</code>. Run it and enter your own details.</p>
+<pre>name = input("Name: ")
+role = input("Your role: ")
+years = int(input("Years of experience: "))
+skill = input("Favourite skill: ")
+
+print("--------------------")
+print(f"Name       : {name}")
+print(f"Role       : {role}")
+print(f"Experience : {years} years")
+print(f"Skill      : {skill}")
+print("--------------------")</pre>
+<button data-in="Ravi&#10;QA Engineer&#10;3&#10;Testing" onclick="loadFrom(this)">Open in editor</button>
+<div class="tip"><b>Make it yours:</b> also print your experience in 5 years, and add a “Goal” line.</div></div>
+
+<div class="step"><h3><span class="num">P2</span>Project 2 (Day 3): Monthly expense calculator</h3>
+<p>Save as <code>expense_calculator.py</code>. It uses <code>float()</code> because money can have decimals.</p>
+<pre>salary = float(input("Monthly salary: "))
+rent = float(input("Rent: "))
+food = float(input("Food: "))
+travel = float(input("Travel: "))
+other = float(input("Other: "))
+
+total = rent + food + travel + other
+saving = salary - total
+
+print(f"Total spent : {total}")
+print(f"You save    : {saving}")
+print(f"Saving is {saving / salary * 100:.1f}% of salary")</pre>
+<button data-in="50000&#10;15000&#10;8000&#10;3000&#10;2000" onclick="loadFrom(this)">Open in editor</button>
+<div class="tip"><b>Make it yours:</b> add a category for EMI or subscriptions, and print the biggest expense.</div></div>
+
+<div class="step"><h3><span class="num">P3</span>Project 3 (Days 4–5): Ticket price calculator</h3>
+<p>This needs <code>if</code>. First spend 15 minutes on <a href="https://www.w3schools.com/python/python_conditions.asp" target="_blank" rel="noopener">W3Schools Python If...Else</a>. Save as <code>ticket_price.py</code>.</p>
+<pre>base_price = 200
+age = int(input("Age: "))
+
+if age &lt; 12:
+    price = base_price * 0.5
+elif age &gt;= 60:
+    price = base_price * 0.7
+else:
+    price = base_price
+
+tickets = int(input("How many tickets? "))
+print(f"Price per ticket: {price}")
+print(f"Total: {price * tickets}")</pre>
+<button data-in="30&#10;2" onclick="loadFrom(this)">Open in editor</button>
+<div class="tip">The 4 spaces before the indented lines are required. Python uses spaces to know which lines belong to the <code>if</code>.</div>
+<p><b>Make it yours:</b> add a weekend surcharge, or ask for the name and print a receipt.</p></div>
+
+<div class="step"><h3><span class="num">!</span>Errors you will definitely see (this is normal)</h3>
+<ul><li><b>SyntaxError:</b> a missing quote or bracket. Look at the line number it shows.</li>
+<li><b>IndentationError:</b> spaces are wrong under <code>if</code> or <code>else</code>.</li>
+<li><b>NameError:</b> you misspelled a variable name.</li>
+<li><b>ValueError:</b> you typed text where a number was expected.</li></ul>
+<p><b>Rule:</b> always read the last line of the red error first. It tells you what is wrong.</p></div>
+
+<div class="step"><h3><span class="num">6</span>Day 6 and 7</h3>
+<p>Day 6: run all three programs once without looking at this page. Create <code>notes.txt</code> and write 3 lines: what I learned, what confused me, what I will try next. Day 7: rest. Then tick Week 1 below and move to Week 2.</p></div>
+

@@ -1,0 +1,42 @@
+[
+ {
+  "title": "JSON extraction",
+  "problem": "An API returns customer JSON. Pull out name, email and order ID, even when a field is missing.",
+  "hint": "Use dict.get() and a default value."
+ },
+ {
+  "title": "HTTP status handling",
+  "problem": "Your client gets 401, 404, 429 and 500. Handle each one differently.",
+  "hint": "429 means wait and retry, 401 means retrying will not help."
+ },
+ {
+  "title": "REST design",
+  "problem": "Design endpoints to create, read, update and delete support tickets.",
+  "hint": "Nouns in URLs, verbs as HTTP methods."
+ },
+ {
+  "title": "Safe tool calling",
+  "problem": "The LLM asks for a tool with invalid arguments. Block it before it runs.",
+  "hint": "Validate with Pydantic, return a clear error to the model."
+ },
+ {
+  "title": "RAG evidence",
+  "problem": "Ask something your documents do not cover. The app must not invent an answer.",
+  "hint": "Check retrieval scores and set a minimum."
+ },
+ {
+  "title": "Human approval",
+  "problem": "The assistant wants to cancel an order. Require user confirmation first.",
+  "hint": "Return a pending action, execute only after approval."
+ },
+ {
+  "title": "Docker debugging",
+  "problem": "Your API in Docker cannot reach the database.",
+  "hint": "localhost inside a container is the container itself."
+ },
+ {
+  "title": "Provider failure",
+  "problem": "The AI provider is slow or down. Add timeouts, a few retries and logs.",
+  "hint": "Cap retries and wait longer between each one."
+ }
+]

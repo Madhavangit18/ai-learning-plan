@@ -1,0 +1,342 @@
+{
+ "phases": [
+  {
+   "name": "Python from zero",
+   "blurb": "Write small programs until Python feels normal."
+  },
+  {
+   "name": "APIs, backend and databases",
+   "blurb": "Talk to the internet: HTTP, security, FastAPI and databases."
+  },
+  {
+   "name": "LLM applications",
+   "blurb": "Make your first AI apps: prompts, JSON output and tool calling."
+  },
+  {
+   "name": "RAG, agents and MCP",
+   "blurb": "Give AI your documents and tools: RAG, agents and MCP."
+  },
+  {
+   "name": "Production skills",
+   "blurb": "Ship like a pro: Git, Docker, cloud and failure testing."
+  },
+  {
+   "name": "Capstone and career",
+   "blurb": "Build the capstone and get ready to apply."
+  }
+ ],
+ "weeks": [
+  {
+   "phase": 0,
+   "title": "Python basics",
+   "build": "Expense calculator and ticket pricing program",
+   "learn": "Variables, strings, numbers, input, operators, print",
+   "docs": "https://docs.python.org/3/tutorial/",
+   "yt": "Python full course for beginners freeCodeCamp",
+   "minis": [
+    "Personal intro card program",
+    "Monthly expense calculator",
+    "Ticket price calculator with child and senior discounts"
+   ]
+  },
+  {
+   "phase": 0,
+   "title": "Logic and data structures",
+   "build": "Contact manager: add, search, update, delete",
+   "learn": "if/else, loops, lists, tuples, sets, dictionaries",
+   "docs": "https://docs.python.org/3/tutorial/datastructures.html",
+   "yt": "Python lists dictionaries loops project beginner",
+   "minis": [
+    "Number guessing game",
+    "Contact manager: add and search",
+    "Contact manager: update and delete"
+   ]
+  },
+  {
+   "phase": 0,
+   "title": "Functions, files and JSON",
+   "build": "Customer JSON processor that validates records and prints a report",
+   "learn": "Functions, exceptions, reading and writing files, JSON",
+   "docs": "https://docs.python.org/3/tutorial/errors.html",
+   "yt": "Python JSON file handling tutorial",
+   "minis": [
+    "Word counter for a text file",
+    "Read customers.json and print valid ones",
+    "Report writer that saves a summary file"
+   ]
+  },
+  {
+   "phase": 0,
+   "title": "Project engineering",
+   "build": "Expense tool with tests on GitHub, plus your first AI app: a script that asks an LLM a question",
+   "learn": "pip, virtual environments, requirements.txt, Git, pytest",
+   "docs": "https://docs.pytest.org/en/stable/",
+   "yt": "Git and GitHub full course for beginners",
+   "minis": [
+    "Run pytest on your calculator functions",
+    "Push three exercises to GitHub",
+    "First AI app: ask an LLM a question (use a mock reply if no key)"
+   ]
+  },
+  {
+   "phase": 1,
+   "title": "HTTP and REST",
+   "build": "Python client for a public API with timeouts and basic retries",
+   "learn": "Methods, status codes, headers, query parameters, JSON bodies",
+   "docs": "https://developer.mozilla.org/en-US/docs/Web/HTTP",
+   "yt": "REST API explained Postman beginner",
+   "minis": [
+    "Call a public jokes or weather API",
+    "Print only name and email from the JSON",
+    "Handle a 404 and a timeout without crashing"
+   ]
+  },
+  {
+   "phase": 1,
+   "title": "API security and integration",
+   "build": "Reusable API client: env-var keys, pagination, rate-limit handling, logging",
+   "learn": "API keys, OAuth 2.0 basics, JWT basics, retries",
+   "docs": "https://requests.readthedocs.io/",
+   "yt": "Python requests library API tutorial",
+   "minis": [
+    "Move your API key into a .env file",
+    "Fetch all pages of results",
+    "Retry on 429 with waiting, plus logging"
+   ]
+  },
+  {
+   "phase": 1,
+   "title": "FastAPI",
+   "build": "Customer management API with Swagger docs",
+   "learn": "Routes, path and query parameters, Pydantic, error handling",
+   "docs": "https://fastapi.tiangolo.com/tutorial/",
+   "yt": "FastAPI full course project Python",
+   "minis": [
+    "Hello endpoint with a Swagger page",
+    "Add GET customer by ID",
+    "Add POST customer with validation"
+   ]
+  },
+  {
+   "phase": 1,
+   "title": "Databases",
+   "build": "Customer API v2 with SQLite or PostgreSQL, validation and API tests",
+   "learn": "SQL revision, CRUD from Python, primary and foreign keys",
+   "docs": "https://www.postgresql.org/docs/current/tutorial.html",
+   "yt": "SQL full course for beginners",
+   "minis": [
+    "Create a customers table in SQLite",
+    "Connect your endpoints to the table",
+    "Write 5 API tests and a Postman collection"
+   ]
+  },
+  {
+   "phase": 2,
+   "title": "LLM fundamentals",
+   "build": "First LLM call from Python, key in env var, plus a mock mode",
+   "learn": "Tokens, context window, prompts, temperature, hallucinations",
+   "docs": "https://ai.google.dev/gemini-api/docs",
+   "yt": "LLM API Python tutorial beginner",
+   "minis": [
+    "Chat with an LLM from the terminal",
+    "Compare answers at temperature 0 and 1",
+    "Add a mock mode that works without a key"
+   ]
+  },
+  {
+   "phase": 2,
+   "title": "Prompts and structured output",
+   "build": "Summarizer and categorizer that returns validated JSON",
+   "learn": "System prompts, few-shot examples, Pydantic output checks",
+   "docs": "https://platform.openai.com/docs",
+   "yt": "prompt engineering structured output JSON Python",
+   "minis": [
+    "Summarize a paragraph in 3 bullets",
+    "Classify support emails by category",
+    "Force JSON output and reject bad replies"
+   ]
+  },
+  {
+   "phase": 2,
+   "title": "Tool calling",
+   "build": "Order assistant that calls safe Python tools (lookup, calculator, mock ticket)",
+   "learn": "Tool schemas, argument validation, permissions, approval",
+   "docs": "https://platform.openai.com/docs/guides/function-calling",
+   "yt": "LLM function calling tool calling Python tutorial",
+   "minis": [
+    "Calculator tool the LLM can call",
+    "Customer lookup tool with mock data",
+    "Block a tool call with invalid arguments"
+   ]
+  },
+  {
+   "phase": 2,
+   "title": "AI support assistant",
+   "build": "Finish ai-order-support-assistant with a mocked LLM in tests",
+   "learn": "Conversation history, logging, retries, separating AI and business logic",
+   "docs": "https://docs.pytest.org/en/stable/",
+   "yt": "pytest mock external API Python",
+   "minis": [
+    "Add conversation memory",
+    "Mock the LLM in 3 pytest tests",
+    "Add logging and a retry on failure"
+   ]
+  },
+  {
+   "phase": 3,
+   "title": "Embeddings and search",
+   "build": "Document search over your own files using Chroma",
+   "learn": "Embeddings, similarity, chunking, vector databases",
+   "docs": "https://docs.trychroma.com/",
+   "yt": "embeddings vector database Chroma Python tutorial",
+   "minis": [
+    "Turn 5 sentences into embeddings",
+    "Find the sentence closest to a query",
+    "Index a text file in Chroma and search it"
+   ]
+  },
+  {
+   "phase": 3,
+   "title": "RAG",
+   "build": "Policy assistant that answers with citations or says it lacks evidence",
+   "learn": "Ingestion, retrieval, context injection, citations",
+   "docs": "https://python.langchain.com/docs/tutorials/rag/",
+   "yt": "RAG implementation Python beginner tutorial",
+   "minis": [
+    "Split a policy text file into chunks",
+    "Answer a question with a citation",
+    "Refuse when the policy has no answer"
+   ]
+  },
+  {
+   "phase": 3,
+   "title": "Agents and workflows",
+   "build": "IT helpdesk assistant with retrieval, mock tickets and human approval",
+   "learn": "Agent vs workflow, state, tool permissions, when not to use agents",
+   "docs": "https://docs.langchain.com/oss/python/langgraph/overview",
+   "yt": "AI agents LangGraph tutorial beginner",
+   "minis": [
+    "Draw your helpdesk flow on paper",
+    "Agent that picks search or ticket tool",
+    "Ask for approval before creating a ticket"
+   ]
+  },
+  {
+   "phase": 3,
+   "title": "MCP",
+   "build": "Local MCP server with safe tools, connected to a small AI app",
+   "learn": "MCP client and server, tools, resources, prompts, permissions",
+   "docs": "https://modelcontextprotocol.io/docs",
+   "yt": "Model Context Protocol MCP Python tutorial",
+   "minis": [
+    "Run the official MCP quickstart server",
+    "Write your own tool: get_order_status",
+    "Connect your AI app to it"
+   ]
+  },
+  {
+   "phase": 4,
+   "title": "Git workflow and Linux",
+   "build": "Branch, pull request and resolved merge conflict on a real repo",
+   "learn": "Branching, PRs, logs, environment variables, secrets",
+   "docs": "https://git-scm.com/book/en/v2",
+   "yt": "Git branching merge conflicts tutorial",
+   "minis": [
+    "Make a branch and open a pull request",
+    "Cause and fix a merge conflict",
+    "Find errors in a log file with grep"
+   ]
+  },
+  {
+   "phase": 4,
+   "title": "Docker",
+   "build": "Containerize your FastAPI app and run it with a database via Compose",
+   "learn": "Images, Dockerfile, ports, volumes, networking",
+   "docs": "https://docs.docker.com/get-started/",
+   "yt": "Docker full course for beginners",
+   "minis": [
+    "Run hello-world in Docker",
+    "Write a Dockerfile for your API",
+    "Run API plus database with Compose"
+   ]
+  },
+  {
+   "phase": 4,
+   "title": "Cloud deployment",
+   "build": "Deploy one small API on a free tier, then delete everything",
+   "learn": "Compute, storage, health checks, logs, cost control",
+   "docs": "https://skillbuilder.aws/",
+   "yt": "AWS cloud fundamentals beginner free course",
+   "minis": [
+    "Create a cloud account and set a budget alert",
+    "Deploy a tiny health-check API",
+    "Delete every resource and confirm"
+   ]
+  },
+  {
+   "phase": 4,
+   "title": "Reliability and testing",
+   "build": "Test suite for 8 failures: provider down, timeout, bad JSON, DB down, empty input, rate limit, no evidence, unauthorized tool",
+   "learn": "Mocking, bounded retries, health endpoints, input validation",
+   "docs": "https://docs.pytest.org/en/stable/",
+   "yt": "pytest tutorial mocking FastAPI testing",
+   "minis": [
+    "Test a timeout and bad JSON",
+    "Test database down and rate limit",
+    "Test missing evidence and unauthorized tool"
+   ]
+  },
+  {
+   "phase": 5,
+   "title": "Capstone: design and core",
+   "build": "Architecture diagram plus FastAPI, LLM, RAG and mock enterprise API working end to end",
+   "learn": "Design first, then wire components",
+   "docs": "https://fastapi.tiangolo.com/tutorial/",
+   "yt": "system design AI application architecture",
+   "minis": [
+    "Draw the architecture diagram",
+    "Connect FastAPI to the LLM",
+    "Add RAG and the mock order API"
+   ]
+  },
+  {
+   "phase": 5,
+   "title": "Capstone: harden",
+   "build": "Auth basics, validation, tool permissions, human approval, tests",
+   "learn": "Security basics and failure handling",
+   "docs": "https://fastapi.tiangolo.com/tutorial/security/",
+   "yt": "FastAPI authentication tutorial",
+   "minis": [
+    "Add login with an API key",
+    "Add approval for sensitive actions",
+    "Write failure and security tests"
+   ]
+  },
+  {
+   "phase": 5,
+   "title": "Capstone: ship",
+   "build": "Docker setup, README, screenshots, demo video",
+   "learn": "Documentation and presentation",
+   "docs": "https://docs.docker.com/get-started/",
+   "yt": "how to write a good GitHub README",
+   "minis": [
+    "Dockerize the whole hub",
+    "Write the README with screenshots",
+    "Record a 2-minute demo video"
+   ]
+  },
+  {
+   "phase": 5,
+   "title": "Portfolio and interviews",
+   "build": "Review all five repos, mock interviews, 3 role applications",
+   "learn": "Explaining your projects and your QA edge",
+   "docs": "https://roadmap.sh/ai-engineer",
+   "yt": "AI engineer interview questions",
+   "minis": [
+    "Tidy all five repos",
+    "Explain each project out loud",
+    "Apply to three roles"
+   ]
+  }
+ ]
+}
