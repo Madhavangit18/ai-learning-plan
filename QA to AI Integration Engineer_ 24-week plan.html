@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>QA to AI Integration Engineer: 24-week build plan</title>
+<meta name="claude:search" content="A 24-week, 90-minutes-a-day learning plan that takes a QA engineer from zero Python to AI integration projects. Covers Python, REST APIs, FastAPI, LLM tool calling, RAG, agents, MCP, Docker and a capstone. Has tickable weekly checklists with progress saved in the browser, build challenges, role comparison and interview questions.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f2f4f1;--card:#fff;--ink:#17202a;--mut:#5b6670;--line:#d5dbd6;--acc:#0b6e4f;--hi:#f3d36b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12171a;--card:#192024;--ink:#e6ebe8;--mut:#9aa6a0;--line:#2a3338;--acc:#5fd0a0;--hi:#7a6a22;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12171a;--card:#192024;--ink:#e6ebe8;--mut:#9aa6a0;--line:#2a3338;--acc:#5fd0a0;--hi:#7a6a22;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:20px 16px 60px}
+h1,h2,h3{font-family:"Iowan Old Style",Georgia,serif;line-height:1.2;margin:0}
+h1{font-size:2rem;margin-bottom:8px}
+h2{font-size:1.4rem;margin:36px 0 6px}
+p{margin:8px 0}
+a{color:var(--acc)}
+.mut{color:var(--mut)}
+.prog{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px;margin:18px 0}
+.bar{height:10px;background:var(--line);border-radius:5px;overflow:hidden;margin-top:8px}
+.bar i{display:block;height:100%;width:0;background:var(--acc);transition:width .3s}
+nav{display:flex;flex-wrap:wrap;gap:6px 16px;margin:10px 0}
+.wk{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:6px;margin:8px 0;padding:10px 12px}
+.wk.done{opacity:.65}
+.wk input{width:22px;height:22px;margin-top:3px;accent-color:var(--acc);flex:none}
+.wk details{flex:1;min-width:0}
+summary{cursor:pointer;font-weight:600}
+summary small{display:block;font-weight:400;color:var(--mut)}
+.body{padding-top:8px}
+.body ul{margin:6px 0;padding-left:20px}
+.chip{display:inline-block;background:var(--hi);color:var(--ink);border-radius:4px;padding:1px 8px;font-size:.85rem;margin-right:6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:12px 14px;margin:8px 0}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.92rem}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:var(--card)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.bar i{transition:none}}
+body{font-size:17px}
+main{max-width:720px}
+h1{font-size:2.3rem;letter-spacing:-.5px;margin-top:12px}
+h2{margin-top:44px;padding-top:12px;border-top:3px solid var(--acc)}
+nav a{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 15px;text-decoration:none;font-size:.9rem;font-weight:600;color:var(--ink)}
+nav a.go{background:var(--acc);border-color:var(--acc);color:var(--card)}
+.wk{border-left:6px solid var(--acc);padding:14px}
+.wk input{width:28px;height:28px}
+summary{font-size:1.05rem}
+.step{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.step h3{font-size:1.2rem;margin-bottom:6px}
+.num{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--acc);color:var(--card);font:700 .95rem system-ui;margin-right:8px}
+pre{background:#0f1a17;color:#d7f5e6;border-radius:8px;padding:12px 14px;overflow-x:auto;font:14px/1.55 ui-monospace,Menlo,Consolas,monospace;margin:10px 0}
+.tip{background:var(--hi);color:var(--ink);padding:10px 12px;border-radius:8px;margin:10px 0}
+.step ol,.step ul{padding-left:22px}
+</style>
+</head>
+<body>
+<main>
+<h1>From QA to AI integration engineer</h1>
+<p class="mut">24 weeks, 90 minutes a day, free tools only. You build three small projects every week, and your first AI app comes in week 4, not at the end.</p>
+
+<div class="prog"><b><span id="n">0</span> of 24 weeks done</b><div class="bar"><i id="b"></i></div></div>
+
+<nav><a class="go" href="#week1">Start here: Week 1</a><a href="#plan">Weekly plan</a><a href="#challenges">Challenges</a><a href="#roles">Roles</a><a href="#interview">Interviews</a><a href="#repos">Portfolio</a></nav>
+
+<div class="card"><b>Before you start: a note on languages.</b> You know Java, and that is a real strength. Most AI integration tutorials, SDKs and MCP examples are in Python, so this plan teaches Python first. Java still works later (Spring AI exists), so keep your Rest Assured and TestNG skills as your testing edge.</div>
+
+<h2>Your daily 90 minutes</h2>
+<div class="scroll"><table>
+<tr><th>Minutes</th><th>Do this</th></tr>
+<tr><td>20</td><td>Learn one concept (video or docs)</td></tr>
+<tr><td>45</td><td>Build: type the code yourself</td></tr>
+<tr><td>15</td><td>Test and debug what you built</td></tr>
+<tr><td>10</td><td>Write notes and commit to GitHub</td></tr>
+</table></div>
+<p><b>Week rhythm:</b> Day 1–2 learn and try small examples. Day 3 build the mini-project. Day 4 extend it. Day 5 test and fix. Day 6 write the README and push. Day 7 rest.</p>
+<p><b>Self score for each week:</b> 0 = could not finish, 1 = finished with lots of help, 2 = finished alone, 3 = can explain it and improve it. Tick a week only when you score 2 or more.</p>
+
+<h2 id="week1">Start here: Week 1 step by step</h2>
+<p class="mut">Follow this in order. Type every line yourself instead of copy-pasting, because typing is how your fingers learn. About 90 minutes a day.</p>
+
+<div class="step"><h3><span class="num">0</span>Setup (first day, 30 minutes)</h3>
+<ol><li>Install Python from <a href="https://www.python.org/downloads/" target="_blank" rel="noopener">python.org/downloads</a>. On Windows, tick “Add python.exe to PATH” before clicking Install.</li>
+<li>Install VS Code from <a href="https://code.visualstudio.com/" target="_blank" rel="noopener">code.visualstudio.com</a>. Open it, go to Extensions, and install “Python”.</li>
+<li>Make a folder called <code>python-foundations-lab</code>. In VS Code choose File, Open Folder, and pick it.</li>
+<li>Create a file <code>hello.py</code> with one line, then run it in the VS Code terminal (Terminal menu, New Terminal):</li></ol>
+<pre>print("Hello, I am learning Python")</pre>
+<pre>python hello.py</pre>
+<p class="mut">On Mac or Linux use <code>python3 hello.py</code>. If you see your message, setup is done.</p></div>
+
+<div class="step"><h3><span class="num">1</span>Where to learn (use only these this week)</h3>
+<ul>
+<li><b>Video, follow along:</b> <a href="https://www.youtube.com/watch?v=_uQrJ0TkZlc" target="_blank" rel="noopener">Programming with Mosh: Python Tutorial for Beginners</a>. Watch only the first hour this week (setup, variables, input, numbers, strings). Pause and type each example. If that link ever fails, search YouTube for the title.</li>
+<li><b>Practice in the browser, no setup:</b> <a href="https://www.w3schools.com/python/python_variables.asp" target="_blank" rel="noopener">W3Schools Python variables</a> has a “Try it Yourself” button on every example.</li>
+<li><b>Free interactive lessons:</b> <a href="https://www.learnpython.org/" target="_blank" rel="noopener">learnpython.org</a></li>
+<li><b>Official reference:</b> <a href="https://docs.python.org/3/tutorial/introduction.html" target="_blank" rel="noopener">Python tutorial, introduction</a></li></ul></div>
+
+<div class="step"><h3><span class="num">2</span>Day 1: variables and print (20 minutes learn, then type this)</h3>
+<p>A variable is a labelled box that stores a value. Text goes in quotes. An f-string (<code>f"..."</code>) lets you put variables inside text using curly brackets.</p>
+<pre>name = "Ravi"
+age = 28
+print("My name is", name)
+print(f"I am {age} years old")
+print(f"Next year I will be {age + 1}")</pre>
+<p>Change the values and run again. Break it on purpose (remove a quote) and read the red error message.</p></div>
+
+<div class="step"><h3><span class="num">3</span>Day 2: asking the user (input)</h3>
+<p><code>input()</code> always gives you text. Use <code>int()</code> or <code>float()</code> to turn it into a number.</p>
+<pre>city = input("Which city do you live in? ")
+print("You live in", city)
+age = int(input("Your age? "))
+print("Next year you will be", age + 1)</pre></div>
+
+<div class="step"><h3><span class="num">P1</span>Project 1 (Days 1–2): Personal intro card</h3>
+<p>Save as <code>intro_card.py</code>. Run it and enter your own details.</p>
+<pre>name = input("Name: ")
+role = input("Your role: ")
+years = int(input("Years of experience: "))
+skill = input("Favourite skill: ")
+
+print("--------------------")
+print(f"Name       : {name}")
+print(f"Role       : {role}")
+print(f"Experience : {years} years")
+print(f"Skill      : {skill}")
+print("--------------------")</pre>
+<div class="tip"><b>Make it yours:</b> also print your experience in 5 years, and add a “Goal” line.</div></div>
+
+<div class="step"><h3><span class="num">P2</span>Project 2 (Day 3): Monthly expense calculator</h3>
+<p>Save as <code>expense_calculator.py</code>. It uses <code>float()</code> because money can have decimals.</p>
+<pre>salary = float(input("Monthly salary: "))
+rent = float(input("Rent: "))
+food = float(input("Food: "))
+travel = float(input("Travel: "))
+other = float(input("Other: "))
+
+total = rent + food + travel + other
+saving = salary - total
+
+print(f"Total spent : {total}")
+print(f"You save    : {saving}")
+print(f"Saving is {saving / salary * 100:.1f}% of salary")</pre>
+<div class="tip"><b>Make it yours:</b> add a category for EMI or subscriptions, and print the biggest expense.</div></div>
+
+<div class="step"><h3><span class="num">P3</span>Project 3 (Days 4–5): Ticket price calculator</h3>
+<p>This needs <code>if</code>. First spend 15 minutes on <a href="https://www.w3schools.com/python/python_conditions.asp" target="_blank" rel="noopener">W3Schools Python If...Else</a>. Save as <code>ticket_price.py</code>.</p>
+<pre>base_price = 200
+age = int(input("Age: "))
+
+if age &lt; 12:
+    price = base_price * 0.5
+elif age &gt;= 60:
+    price = base_price * 0.7
+else:
+    price = base_price
+
+tickets = int(input("How many tickets? "))
+print(f"Price per ticket: {price}")
+print(f"Total: {price * tickets}")</pre>
+<div class="tip">The 4 spaces before the indented lines are required. Python uses spaces to know which lines belong to the <code>if</code>.</div>
+<p><b>Make it yours:</b> add a weekend surcharge, or ask for the name and print a receipt.</p></div>
+
+<div class="step"><h3><span class="num">!</span>Errors you will definitely see (this is normal)</h3>
+<ul><li><b>SyntaxError:</b> a missing quote or bracket. Look at the line number it shows.</li>
+<li><b>IndentationError:</b> spaces are wrong under <code>if</code> or <code>else</code>.</li>
+<li><b>NameError:</b> you misspelled a variable name.</li>
+<li><b>ValueError:</b> you typed text where a number was expected.</li></ul>
+<p><b>Rule:</b> always read the last line of the red error first. It tells you what is wrong.</p></div>
+
+<div class="step"><h3><span class="num">6</span>Day 6 and 7</h3>
+<p>Day 6: run all three programs once without looking at this page. Create <code>notes.txt</code> and write 3 lines: what I learned, what confused me, what I will try next. Day 7: rest. Then tick Week 1 below and move to Week 2.</p></div>
+
+<h2 id="plan">The 24-week plan</h2>
+<p class="mut">Tap a week to open it. The current week opens automatically.</p>
+<div id="weeks"></div>
+
+<h2 id="challenges">Build challenges</h2>
+<p class="mut">Try each one before opening the hint. Write at least three test cases for every challenge.</p>
+<div id="ch"></div>
+
+<h2 id="roles">Which role fits you?</h2>
+<p>Every company defines these titles differently, and none guarantees low pressure. Always ask the interview questions below.</p>
+<div class="scroll"><table>
+<tr><th>Role</th><th>Usually</th><th>Customer contact</th><th>Production pressure</th></tr>
+<tr><td>AI application / backend engineer</td><td>Builds AI features inside one product</td><td>Low</td><td>Medium, depends on the team</td></tr>
+<tr><td>AI integration engineer</td><td>Connects models, APIs, databases and enterprise tools</td><td>Low to medium</td><td>Medium</td></tr>
+<tr><td>AI platform engineer</td><td>Builds shared infrastructure and tooling</td><td>Low (internal users)</td><td>Often higher, may include on-call</td></tr>
+<tr><td>Forward deployed engineer</td><td>Builds solutions at customer sites</td><td>High</td><td>Often high, with customer deadlines</td></tr>
+</table></div>
+<p>Your QA and Informatica integration background transfers well: you already test API flows, validate data, debug failures and understand enterprise workflows. You are not starting over.</p>
+
+<h2 id="interview">Questions to ask every interviewer</h2>
+<ul>
+<li>Is this role customer-facing, and how many customer calls a week?</li>
+<li>Is there an on-call rotation, and who owns production incidents?</li>
+<li>How much time is planned development versus urgent support?</li>
+<li>Are deadlines set by external customers?</li>
+<li>Does the team deploy and maintain what it builds?</li>
+<li>Is the work mostly integration development or support?</li>
+</ul>
+<h3>Topics to practise answering</h3>
+<p>Python basics, REST and status codes, FastAPI, SQL joins, how tool calling works, why RAG reduces hallucinations, what MCP is, Docker networking, and how you would debug a failing integration. Frame your QA years as your strength: failure scenarios, validation and automated tests.</p>
+
+<h2 id="repos">Your five GitHub repositories</h2>
+<div class="card"><b>python-foundations-lab</b> (weeks 1–4)<br><b>customer-management-api</b> (weeks 5–8)<br><b>ai-order-support-assistant</b> (weeks 9–12)<br><b>company-knowledge-assistant</b> (weeks 13–16)<br><b>enterprise-ai-integration-hub</b> (weeks 17–24, the capstone)</div>
+<p>Every repo needs: a README that says what problem it solves, setup and run steps, sample requests and responses, how to run tests, a screenshot or short demo video, and known limitations. Commit a <code>.env.example</code> and keep your real <code>.env</code> in <code>.gitignore</code>. Never push API keys.</p>
+<p class="mut">Free API tiers and limits change often. Check the provider’s pricing page before you start, and build a mock mode so you can finish every exercise without paying.</p>
+</main>
+
+<script>
+var W=[
+["Python basics","Expense calculator and ticket pricing program","Variables, strings, numbers, input, operators, print","https://docs.python.org/3/tutorial/","Python full course for beginners freeCodeCamp"],
+["Logic and data structures","Contact manager: add, search, update, delete","if/else, loops, lists, tuples, sets, dictionaries","https://docs.python.org/3/tutorial/datastructures.html","Python lists dictionaries loops project beginner"],
+["Functions, files and JSON","Customer JSON processor that validates records and prints a report","Functions, exceptions, reading and writing files, JSON","https://docs.python.org/3/tutorial/errors.html","Python JSON file handling tutorial"],
+["Project engineering","Expense tool with tests on GitHub, plus your first AI app: a script that asks an LLM a question","pip, virtual environments, requirements.txt, Git, pytest","https://docs.pytest.org/en/stable/","Git and GitHub full course for beginners"],
+["HTTP and REST","Python client for a public API with timeouts and basic retries","Methods, status codes, headers, query parameters, JSON bodies","https://developer.mozilla.org/en-US/docs/Web/HTTP","REST API explained Postman beginner"],
+["API security and integration","Reusable API client: env-var keys, pagination, rate-limit handling, logging","API keys, OAuth 2.0 basics, JWT basics, retries","https://requests.readthedocs.io/","Python requests library API tutorial"],
+["FastAPI","Customer management API with Swagger docs","Routes, path and query parameters, Pydantic, error handling","https://fastapi.tiangolo.com/tutorial/","FastAPI full course project Python"],
+["Databases","Customer API v2 with SQLite or PostgreSQL, validation and API tests","SQL revision, CRUD from Python, primary and foreign keys","https://www.postgresql.org/docs/current/tutorial.html","SQL full course for beginners"],
+["LLM fundamentals","First LLM call from Python, key in env var, plus a mock mode","Tokens, context window, prompts, temperature, hallucinations","https://ai.google.dev/gemini-api/docs","LLM API Python tutorial beginner"],
+["Prompts and structured output","Summarizer and categorizer that returns validated JSON","System prompts, few-shot examples, Pydantic output checks","https://platform.openai.com/docs","prompt engineering structured output JSON Python"],
+["Tool calling","Order assistant that calls safe Python tools (lookup, calculator, mock ticket)","Tool schemas, argument validation, permissions, approval","https://platform.openai.com/docs/guides/function-calling","LLM function calling tool calling Python tutorial"],
+["AI support assistant","Finish ai-order-support-assistant with a mocked LLM in tests","Conversation history, logging, retries, separating AI and business logic","https://docs.pytest.org/en/stable/","pytest mock external API Python"],
+["Embeddings and search","Document search over your own files using Chroma","Embeddings, similarity, chunking, vector databases","https://docs.trychroma.com/","embeddings vector database Chroma Python tutorial"],
+["RAG","Policy assistant that answers with citations or says it lacks evidence","Ingestion, retrieval, context injection, citations","https://python.langchain.com/docs/tutorials/rag/","RAG implementation Python beginner tutorial"],
+["Agents and workflows","IT helpdesk assistant with retrieval, mock tickets and human approval","Agent vs workflow, state, tool permissions, when not to use agents","https://docs.langchain.com/oss/python/langgraph/overview","AI agents LangGraph tutorial beginner"],
+["MCP","Local MCP server with safe tools, connected to a small AI app","MCP client and server, tools, resources, prompts, permissions","https://modelcontextprotocol.io/docs","Model Context Protocol MCP Python tutorial"],
+["Git workflow and Linux","Branch, pull request and resolved merge conflict on a real repo","Branching, PRs, logs, environment variables, secrets","https://git-scm.com/book/en/v2","Git branching merge conflicts tutorial"],
+["Docker","Containerize your FastAPI app and run it with a database via Compose","Images, Dockerfile, ports, volumes, networking","https://docs.docker.com/get-started/","Docker full course for beginners"],
+["Cloud deployment","Deploy one small API on a free tier, then delete everything","Compute, storage, health checks, logs, cost control","https://skillbuilder.aws/","AWS cloud fundamentals beginner free course"],
+["Reliability and testing","Test suite for 8 failures: provider down, timeout, bad JSON, DB down, empty input, rate limit, no evidence, unauthorized tool","Mocking, bounded retries, health endpoints, input validation","https://docs.pytest.org/en/stable/","pytest tutorial mocking FastAPI testing"],
+["Capstone: design and core","Architecture diagram plus FastAPI, LLM, RAG and mock enterprise API working end to end","Design first, then wire components","https://fastapi.tiangolo.com/tutorial/","system design AI application architecture"],
+["Capstone: harden","Auth basics, validation, tool permissions, human approval, tests","Security basics and failure handling","https://fastapi.tiangolo.com/tutorial/security/","FastAPI authentication tutorial"],
+["Capstone: ship","Docker setup, README, screenshots, demo video","Documentation and presentation","https://docs.docker.com/get-started/","how to write a good GitHub README"],
+["Portfolio and interviews","Review all five repos, mock interviews, 3 role applications","Explaining your projects and your QA edge","https://roadmap.sh/ai-engineer","AI engineer interview questions"]
+];
+var M=[
+["Personal intro card program","Monthly expense calculator","Ticket price calculator with child and senior discounts"],
+["Number guessing game","Contact manager: add and search","Contact manager: update and delete"],
+["Word counter for a text file","Read customers.json and print valid ones","Report writer that saves a summary file"],
+["Run pytest on your calculator functions","Push three exercises to GitHub","First AI app: ask an LLM a question (use a mock reply if no key)"],
+["Call a public jokes or weather API","Print only name and email from the JSON","Handle a 404 and a timeout without crashing"],
+["Move your API key into a .env file","Fetch all pages of results","Retry on 429 with waiting, plus logging"],
+["Hello endpoint with a Swagger page","Add GET customer by ID","Add POST customer with validation"],
+["Create a customers table in SQLite","Connect your endpoints to the table","Write 5 API tests and a Postman collection"],
+["Chat with an LLM from the terminal","Compare answers at temperature 0 and 1","Add a mock mode that works without a key"],
+["Summarize a paragraph in 3 bullets","Classify support emails by category","Force JSON output and reject bad replies"],
+["Calculator tool the LLM can call","Customer lookup tool with mock data","Block a tool call with invalid arguments"],
+["Add conversation memory","Mock the LLM in 3 pytest tests","Add logging and a retry on failure"],
+["Turn 5 sentences into embeddings","Find the sentence closest to a query","Index a text file in Chroma and search it"],
+["Split a policy text file into chunks","Answer a question with a citation","Refuse when the policy has no answer"],
+["Draw your helpdesk flow on paper","Agent that picks search or ticket tool","Ask for approval before creating a ticket"],
+["Run the official MCP quickstart server","Write your own tool: get_order_status","Connect your AI app to it"],
+["Make a branch and open a pull request","Cause and fix a merge conflict","Find errors in a log file with grep"],
+["Run hello-world in Docker","Write a Dockerfile for your API","Run API plus database with Compose"],
+["Create a cloud account and set a budget alert","Deploy a tiny health-check API","Delete every resource and confirm"],
+["Test a timeout and bad JSON","Test database down and rate limit","Test missing evidence and unauthorized tool"],
+["Draw the architecture diagram","Connect FastAPI to the LLM","Add RAG and the mock order API"],
+["Add login with an API key","Add approval for sensitive actions","Write failure and security tests"],
+["Dockerize the whole hub","Write the README with screenshots","Record a 2-minute demo video"],
+["Tidy all five repos","Explain each project out loud","Apply to three roles"]
+];
+var P=["Phase 1: Python from zero","Phase 2: APIs, backend and databases","Phase 3: LLM applications","Phase 4: RAG, agents and MCP","Phase 5: Production skills","Phase 6: Capstone and career"];
+var C=[
+["JSON extraction","An API returns customer JSON. Pull out name, email and order ID, even when a field is missing.","Use dict.get() and a default value."],
+["HTTP status handling","Your client gets 401, 404, 429 and 500. Handle each one differently.","429 means wait and retry, 401 means retrying will not help."],
+["REST design","Design endpoints to create, read, update and delete support tickets.","Nouns in URLs, verbs as HTTP methods."],
+["Safe tool calling","The LLM asks for a tool with invalid arguments. Block it before it runs.","Validate with Pydantic, return a clear error to the model."],
+["RAG evidence","Ask something your documents do not cover. The app must not invent an answer.","Check retrieval scores and set a minimum."],
+["Human approval","The assistant wants to cancel an order. Require user confirmation first.","Return a pending action, execute only after approval."],
+["Docker debugging","Your API in Docker cannot reach the database.","localhost inside a container is the container itself."],
+["Provider failure","The AI provider is slow or down. Add timeouts, a few retries and logs.","Cap retries and wait longer between each one."]
+];
+var key="ai-plan-done",done=[];
+try{done=JSON.parse(localStorage.getItem(key)||"[]")}catch(e){done=[]}
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+function render(){
+ var h="",cur=0;while(done.indexOf(cur)>-1)cur++;
+ W.forEach(function(w,i){
+  if(i%4==0)h+="<h3 style='margin:22px 0 4px'>"+P[i/4]+"</h3>";
+  var d=done.indexOf(i)>-1;
+  h+="<div class='wk"+(d?" done":"")+"'><input type='checkbox' aria-label='Week "+(i+1)+" done' data-i='"+i+"'"+(d?" checked":"")+"><details"+(i==cur?" open":"")+"><summary>Week "+(i+1)+": "+esc(w[0])+"<small>Build: "+esc(w[1])+"</small></summary><div class='body'><p><span class='chip'>Learn</span>"+esc(w[2])+"</p><ul><li><a href='"+w[3]+"' target='_blank' rel='noopener'>Official docs</a></li><li><a href='https://www.youtube.com/results?search_query="+encodeURIComponent(w[4])+"' target='_blank' rel='noopener'>Find a video on YouTube</a></li></ul><p><span class='chip'>Mini projects</span></p><ul>"+M[i].map(function(m,j){return "<li><b>"+["Days 1–2","Day 3","Days 4–5"][j]+":</b> "+esc(m)+"</li>"}).join("")+"</ul><p><span class='chip'>Push</span>Code, tests and a short README on GitHub</p></div></details></div>";
+ });
+ document.getElementById("weeks").innerHTML=h;
+ document.getElementById("n").textContent=done.length;
+ document.getElementById("b").style.width=(done.length/24*100)+"%";
+}
+document.getElementById("weeks").addEventListener("change",function(e){
+ var i=+e.target.getAttribute("data-i"),k=done.indexOf(i);
+ if(e.target.checked&&k<0)done.push(i);else if(!e.target.checked&&k>-1)done.splice(k,1);
+ try{localStorage.setItem(key,JSON.stringify(done))}catch(x){}
+ render();
+});
+document.getElementById("ch").innerHTML=C.map(function(c,i){return "<details class='card'><summary>Challenge "+(i+1)+": "+c[0]+"<small>"+c[1]+"</small></summary><p><b>Hint:</b> "+c[2]+"</p></details>"}).join("");
+render();
+</script>
+</body>
+</html>
